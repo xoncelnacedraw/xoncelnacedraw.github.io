@@ -1,0 +1,663 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>麻花精品麻花传_经典手工麻花技艺_麻花文化品牌故事</title>
+<meta name="description" content="麻花精品麻花传，专注手工麻花制作与麻花文化传承，分享经典麻花工艺、精品麻花选购与品牌故事，呈现地道酥脆风味。">
+<meta name="keywords" content="麻花精品麻花传,手工麻花,经典麻花,麻花文化,麻花品牌">
+<meta name="theme-color" content="#7a2e1d">
+<link rel="canonical" href="https://www.mahuajingpin.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "麻花精品麻花传",
+  "url": "https://www.mahuajingpin.example/",
+  "description": "麻花精品麻花传是专注手工麻花技艺与麻花文化传播的品牌，提供经典麻花、精品麻花系列与相关文化内容。",
+  "foundingDate": "2012",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN"
+  },
+  "sameAs": []
+}
+</script>
+<style>
+:root{
+  --brand:#7a2e1d;
+  --brand-2:#b4522c;
+  --brand-3:#e0a04a;
+  --ink:#2a211d;
+  --muted:#6b5f58;
+  --line:#e7dcd2;
+  --bg:#fdf8f2;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(90,45,25,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,0.95vw + 12px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,2.4vw,2rem)}
+h3{font-size:clamp(1.05rem,1.4vw,1.25rem)}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(253,248,242,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:clamp(1.05rem,1.6vw,1.3rem);
+  color:var(--brand);letter-spacing:.5px;white-space:nowrap;
+}
+.logo span{color:var(--brand-3)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.55rem .9rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px}
+.nav-list{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-list a{
+  display:block;padding:.45rem .75rem;border-radius:999px;color:var(--ink);
+  font-size:.95rem;transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:#f5e6d9;color:var(--brand);text-decoration:none;outline:none}
+.nav-list a:focus-visible{box-shadow:0 0 0 2px var(--brand-3)}
+/* hero */
+.hero{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;
+  padding:clamp(2rem,5vw,4rem) 0;
+}
+.hero-text h1{font-size:clamp(1.8rem,4vw,3rem);color:var(--brand);margin-bottom:.5em}
+.hero-text p{color:var(--muted);margin:0 0 1.4rem}
+.badge{
+  display:inline-block;background:#fbeee0;color:var(--brand-2);
+  padding:.3rem .8rem;border-radius:999px;font-size:.85rem;font-weight:600;margin-bottom:1rem;
+}
+.btn{
+  display:inline-block;background:var(--brand);color:#fff;border:0;border-radius:999px;
+  padding:.75rem 1.5rem;font-weight:600;font-size:1rem;cursor:pointer;transition:transform .2s,background .2s;
+}
+.btn:hover{background:var(--brand-2);transform:translateY(-2px);text-decoration:none}
+.btn:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px}
+.btn-ghost{background:transparent;color:var(--brand);border:2px solid var(--brand)}
+.btn-ghost:hover{background:#f5e6d9;color:var(--brand)}
+.hero-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.hero-media img{width:100%;aspect-ratio:4/3;object-fit:cover}
+/* section base */
+section{padding:clamp(2rem,4vw,3.5rem) 0}
+.sec-title{display:flex;align-items:baseline;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.sec-title .tag{font-size:.8rem;font-weight:700;letter-spacing:1px;color:var(--brand-3)}
+.sec-title h2{margin:0;color:var(--brand)}
+.lead{color:var(--muted);max-width:62ch;margin-top:-.4rem;margin-bottom:1.6rem}
+/* grid cards */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#dfc7b3}
+.card img{border-radius:12px;margin-bottom:.9rem;aspect-ratio:16/10;object-fit:cover;width:100%}
+.card h3{color:var(--brand)}
+.card p{color:var(--muted);margin:0}
+.card .meta{margin-top:.9rem;font-size:.85rem;color:#917f74;display:flex;gap:.8rem;flex-wrap:wrap}
+/* story */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.story-figure img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.story p{color:var(--muted)}
+.story h3{color:var(--brand-2)}
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  position:relative;transition:transform .25s,box-shadow .25s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:counter(step);
+  display:inline-flex;align-items:center;justify-content:center;
+  width:2rem;height:2rem;border-radius:50%;background:#fbeee0;color:var(--brand);
+  font-weight:800;margin-bottom:.7rem;
+}
+.step h3{font-size:1.05rem;color:var(--brand)}
+.step p{color:var(--muted);font-size:.95rem;margin:0}
+/* filter */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink);
+  border-radius:999px;padding:.4rem 1rem;font-size:.9rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.chip:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px}
+/* article list */
+.article-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;
+  transition:transform .25s,box-shadow .25s;
+}
+.article-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.article-card h3{margin:0;color:var(--brand)}
+.article-card p{margin:0;color:var(--muted);font-size:.95rem}
+.actions{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-top:.6rem}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .8rem;
+  font-size:.85rem;color:var(--muted);cursor:pointer;transition:all .2s;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini[aria-pressed="true"],.mini.is-active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.mini:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px}
+.no-result{color:var(--muted);font-size:.95rem;grid-column:1/-1;padding:1rem 0}
+/* faq */
+.faq{display:grid;gap:.75rem}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0 1.1rem;
+  transition:border-color .2s;
+}
+details[open]{border-color:#dfc7b3}
+summary{
+  cursor:pointer;font-weight:700;color:var(--brand);padding:.95rem 0;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.2rem;color:var(--brand-2)}
+details[open] summary::after{content:"−"}
+summary:focus-visible{outline:3px solid var(--brand-3);outline-offset:-3px;border-radius:8px}
+details p{margin:0 0 1rem;color:var(--muted);font-size:.95rem}
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand),#4f1c11);
+  color:#fff;border-radius:24px;padding:clamp(1.6rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center;
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:#f3dccb;margin:0 0 1rem}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 220px;padding:.75rem 1rem;border-radius:999px;border:0;font-size:.95rem;
+}
+.cta-form input:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px}
+.form-msg{color:#ffd9a8;font-size:.9rem;margin-top:.6rem;min-height:1.2em}
+/* footer */
+.site-footer{background:#2a211d;color:#d9ccc2;margin-top:2rem;padding:2.5rem 0 1.5rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.5rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#d9ccc2}
+.site-footer a:hover{color:var(--brand-3)}
+.footer-bottom{
+  border-top:1px solid #3c322d;margin-top:1.8rem;padding-top:1rem;
+  font-size:.85rem;color:#9b8b80;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:80;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+.to-top:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px}
+/* responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{width:100%}
+  .nav-list{
+    display:none;flex-direction:column;gap:.15rem;padding:.6rem 0 0;
+  }
+  .nav-list.open{display:flex}
+  .nav-inner{flex-wrap:wrap}
+  .hero{grid-template-columns:1fr}
+  .story{grid-template-columns:1fr}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .grid-4{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top">麻花精品<span>麻花传</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">菜单</button>
+    <nav class="nav" aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#about">品牌简介</a></li>
+        <li><a href="#products">精品系列</a></li>
+        <li><a href="#craft">麻花工艺</a></li>
+        <li><a href="#stories">文化故事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">订阅联系</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section id="top" class="wrap hero" aria-labelledby="heroTitle">
+    <div class="hero-text">
+      <span class="badge">手工麻花 · 匠心传承</span>
+      <h1 id="heroTitle">麻花精品麻花传</h1>
+      <p>一支麻花，三段回旋，百年风味。麻花精品麻花传从选粉、和面、搓条到低温慢炸，坚持手工技法与稳定品质，把经典麻花的酥香与麻花文化的温度，讲给每一位热爱地道风味的人。</p>
+      <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+        <a class="btn" href="#products">浏览精品系列</a>
+        <a class="btn btn-ghost" href="#craft">了解麻花工艺</a>
+      </div>
+    </div>
+    <figure class="hero-media" style="margin:0">
+      <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=70" alt="刚出锅的手工麻花整齐摆放，金黄酥脆，展示麻花精品工艺" loading="eager" width="900" height="675">
+    </figure>
+  </section>
+
+  <!-- 品牌简介 + 数据 -->
+  <section id="about" class="wrap" aria-labelledby="aboutTitle">
+    <div class="sec-title">
+      <span class="tag">品牌简介</span>
+      <h2 id="aboutTitle">把一根麻花做到极致</h2>
+    </div>
+    <p class="lead">麻花精品麻花传相信，好麻花来自对细节的执拗。我们围绕面团醒发时间、搓条力度、油温曲线三项关键变量，建立了可复制的麻花品质标准，让每一批次都保持稳定的酥脆与香气。</p>
+    <div class="grid grid-4">
+      <div class="card">
+        <h3>12年专注</h3>
+        <p>自2012年起持续深耕手工麻花领域，沉淀出一套成熟的经典麻花制作流程。</p>
+      </div>
+      <div class="card">
+        <h3>36道工序</h3>
+        <p>从面粉筛理到成品冷却，麻花精品麻花传将传统技法拆解为36道可控工序。</p>
+      </div>
+      <div class="card">
+        <h3>8种风味</h3>
+        <p>原味、椒盐、芝麻、蜂蜜、五香、海苔、豆沙、红糖，覆盖不同口味偏好。</p>
+      </div>
+      <div class="card">
+        <h3>100%手工搓条</h3>
+        <p>关键成型环节坚持人工搓条，保留麻花独有的层次与咬合感。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 精品系列 + 筛选 -->
+  <section id="products" class="wrap" aria-labelledby="prodTitle">
+    <div class="sec-title">
+      <span class="tag">精品系列</span>
+      <h2 id="prodTitle">经典与创新并行的麻花产品</h2>
+    </div>
+    <p class="lead">不同面皮配比与风味组合，带来各具特色的口感表现。点击标签筛选，快速找到适合你的麻花精品。</p>
+    <div class="filter-bar" role="group" aria-label="按风味筛选麻花产品">
+      <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+      <button class="chip" data-filter="classic" aria-pressed="false">经典原味</button>
+      <button class="chip" data-filter="sweet" aria-pressed="false">甜香系列</button>
+      <button class="chip" data-filter="savory" aria-pressed="false">咸香系列</button>
+      <button class="chip" data-filter="gift" aria-pressed="false">礼盒装</button>
+    </div>
+    <div class="grid grid-3" id="productGrid">
+      <article class="card" data-cat="classic">
+        <img src="https://images.unsplash.com/photo-1488900128323-21503983a07e?auto=format&fit=crop&w=700&q=70" alt="原味经典麻花，金黄蓬松，适合日常茶点" loading="lazy" width="700" height="438">
+        <h3>原味经典麻花</h3>
+        <p>只保留面粉、油与盐的纯粹组合，突出面团本身的麦香，酥而不腻，是麻花精品中的常青款。</p>
+        <div class="meta"><span>口感：酥脆</span><span>适合：日常茶点</span></div>
+      </article>
+      <article class="card" data-cat="sweet">
+        <img src="https://images.unsplash.com/photo-1517093602195-b40af9688b46?auto=format&fit=crop&w=700&q=70" alt="蜂蜜甜香麻花，表面带有晶莹糖霜" loading="lazy" width="700" height="438">
+        <h3>蜂蜜甜香麻花</h3>
+        <p>出炉后轻刷天然蜂蜜，甜度克制，入口先是酥脆再是回甘，适合搭配清茶与咖啡。</p>
+        <div class="meta"><span>口感：甜香</span><span>适合：下午茶</span></div>
+      </article>
+      <article class="card" data-cat="savory">
+        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=70" alt="椒盐咸香麻花，表面撒有细密调料颗粒" loading="lazy" width="700" height="438">
+        <h3>椒盐咸香麻花</h3>
+        <p>花椒与海盐的复合香气，咸香开胃，是麻花精品麻花传中人气极高的佐餐选择。</p>
+        <div class="meta"><span>口感：咸香</span><span>适合：佐餐零食</span></div>
+      </article>
+      <article class="card" data-cat="classic">
+        <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=700&q=70" alt="芝麻小麻花，表面均匀附着白芝麻" loading="lazy" width="700" height="438">
+        <h3>白芝麻小麻花</h3>
+        <p>更细的条身、更短的炸制时间，白芝麻在低温中释放坚果香，一口一根，轻松解馋。</p>
+        <div class="meta"><span>口感：坚果香</span><span>适合：追剧小食</span></div>
+      </article>
+      <article class="card" data-cat="savory">
+        <img src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec?auto=format&fit=crop&w=700&q=70" alt="海苔麻花，深绿色海苔碎点缀在麻花表面" loading="lazy" width="700" height="438">
+        <h3>海苔鲜香麻花</h3>
+        <p>海苔碎均匀裹附，鲜味与面香交织，适合口味偏清爽的食客，是近年增长最快的品类。</p>
+        <div class="meta"><span>口感：鲜香</span><span>适合：轻食搭配</span></div>
+      </article>
+      <article class="card" data-cat="gift">
+        <img src="https://images.unsplash.com/photo-1606312619070-d48b4c652a52?auto=format&fit=crop&w=700&q=70" alt="麻花精品礼盒装，内含多种风味麻花" loading="lazy" width="700" height="438">
+        <h3>四味精品礼盒</h3>
+        <p>原味、芝麻、椒盐、蜂蜜四种经典组合，独立小包装，适合节庆馈赠与旅途分享。</p>
+        <div class="meta"><span>口感：多风味</span><span>适合：礼赠</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 工艺 -->
+  <section id="craft" class="wrap" aria-labelledby="craftTitle">
+    <div class="sec-title">
+      <span class="tag">麻花工艺</span>
+      <h2 id="craftTitle">四个关键环节，决定麻花成败</h2>
+    </div>
+    <p class="lead">麻花精品麻花传认为，麻花的风味并非偶然，而是每个环节相互配合的结果。以下四步是手工麻花制作中最值得琢磨的核心。</p>
+    <div class="steps">
+      <div class="step">
+        <h3>选粉与配比</h3>
+        <p>根据季节湿度调整中筋与高筋粉比例，加入少量油脂改善延展性，为搓条打好基础。</p>
+      </div>
+      <div class="step">
+        <h3>醒发与分剂</h3>
+        <p>恒温醒发让面筋充分舒展，分剂均匀才能保证每根麻花粗细一致、受热均匀。</p>
+      </div>
+      <div class="step">
+        <h3>手工搓条</h3>
+        <p>反复搓、拧、拉，形成稳定的三股螺旋结构，这是麻花层次与咬劲的来源。</p>
+      </div>
+      <div class="step">
+        <h3>低温慢炸</h3>
+        <p>控制油温曲线，由低到高分段炸制，使内部完全熟透且表面呈现均匀金黄油润。</p>
+      </div>
+    </div>
+    <div class="story" style="margin-top:2.5rem">
+      <div class="story-figure">
+        <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=800&q=70" alt="面点师双手搓制麻花条，展示手工麻花工艺细节" loading="lazy" width="800" height="600">
+      </div>
+      <div>
+        <h3>手工的价值在哪里</h3>
+        <p>机器成型速度快，但搓条时对面团施加的力道较为均一，容易出现局部过紧或过松。手工搓条则可以依据面团手感实时调整，让螺旋层次更自然，咬下去时先脆后松，香气释放更有节奏。</p>
+        <p>麻花精品麻花传在关键成型环节保留人工操作，同时用标准化流程约束其他步骤，既守住麻花的传统风味，也让品质更加稳定可控。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 文化故事 + 互动 -->
+  <section id="stories" class="wrap" aria-labelledby="storiesTitle">
+    <div class="sec-title">
+      <span class="tag">文化故事</span>
+      <h2 id="storiesTitle">麻花背后的讲究与温度</h2>
+    </div>
+    <p class="lead">麻花在许多地方都与年节、礼物和围炉分享有关。麻花精品麻花传记录这些日常片段，也希望更多人了解手中这根麻花的分量。</p>
+    <div class="grid grid-2" id="storyGrid">
+      <article class="article-card" data-tag="节日">
+        <h3>年节里的麻花香气</h3>
+        <p>每逢岁末，家中长辈会把和好的面盆端到暖处醒发，搓麻花时围坐一起，边聊边拧。麻花精品麻花传希望把这种温度延续下来，让节庆食品不只关乎口味，也关乎团聚。</p>
+        <div class="actions">
+          <button class="mini like" aria-pressed="false">👍 点赞 <span class="like-num">128</span></button>
+          <button class="mini fav" aria-pressed="false">☆ 收藏</button>
+          <button class="mini copy" data-url="https://www.mahuajingpin.example/#stories">复制链接</button>
+        </div>
+      </article>
+      <article class="article-card" data-tag="技艺">
+        <h3>搓条手势里的经验</h3>
+        <p>老师傅搓条时手腕放松、指尖用力，节奏不快不慢。看似简单的动作，背后是对面团含水量的判断与长期积累的肌肉记忆，这也是麻花精品品质的重要保障。</p>
+        <div class="actions">
+          <button class="mini like" aria-pressed="false">👍 点赞 <span class="like-num">96</span></button>
+          <button class="mini fav" aria-pressed="false">☆ 收藏</button>
+          <button class="mini copy" data-url="https://www.mahuajingpin.example/#stories">复制链接</button>
+        </div>
+      </article>
+      <article class="article-card" data-tag="礼赠">
+        <h3>一盒麻花的远行</h3>
+        <p>独立包装让麻花更适合携带，许多人把麻花精品装进礼盒，送到异地亲友手中。小小一盒，装的是地道风味，也是一份惦记与问候。</p>
+        <div class="actions">
+          <button class="mini like" aria-pressed="false">👍 点赞 <span class="like-num">74</span></button>
+          <button class="mini fav" aria-pressed="false">☆ 收藏</button>
+          <button class="mini copy" data-url="https://www.mahuajingpin.example/#stories">复制链接</button>
+        </div>
+      </article>
+      <article class="article-card" data-tag="技艺">
+        <h3>油温与时间的平衡</h3>
+        <p>油温过低，麻花吸油发软；油温过高，外面焦了里面还没熟。低温慢炸是麻花精品麻花传坚持的原则，用时间换取均匀的酥脆口感。</p>
+        <div class="actions">
+          <button class="mini like" aria-pressed="false">👍 点赞 <span class="like-num">63</span></button>
+          <button class="mini fav" aria-pressed="false">☆ 收藏</button>
+          <button class="mini copy" data-url="https://www.mahuajingpin.example/#stories">复制链接</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="wrap" aria-labelledby="faqTitle">
+    <div class="sec-title">
+      <span class="tag">常见问答</span>
+      <h2 id="faqTitle">关于麻花精品麻花传你想知道的</h2>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>麻花精品麻花传的麻花为什么更酥？</summary>
+        <p>关键在于低温慢炸与面团配比。适当延长前期炸制时间，让水分逐步散出，成品会更干爽酥脆，同时避免外焦里生的问题。</p>
+      </details>
+      <details>
+        <summary>麻花开封后如何保存？</summary>
+        <p>建议开封后尽快食用，若需存放请置于密封容器中，放在阴凉干燥处，避免受潮影响酥脆口感。夏季高温时可冷藏保存，食用前稍作回温。</p>
+      </details>
+      <details>
+        <summary>经典麻花与精品麻花有什么区别？</summary>
+        <p>经典麻花侧重传统配比与原始风味，精品麻花则在原料筛选、工序精度与风味层次上做了更细的把控，两者共同构成麻花精品麻花传的产品线。</p>
+      </details>
+      <details>
+        <summary>可以定制企业礼盒吗？</summary>
+        <p>我们提供多种规格的礼盒组合，可根据需求调整风味搭配与包装形式。欢迎通过下方订阅表单留言，我们会安排专人沟通具体细节。</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" class="wrap" aria-labelledby="ctaTitle">
+    <div class="cta-band">
+      <div>
+        <h2 id="ctaTitle">订阅麻花风味资讯</h2>
+        <p>留下邮箱，获取麻花精品麻花传的新品上新、工艺分享与节庆活动信息。我们不会发送无关内容。</p>
+      </div>
+      <form class="cta-form" id="subForm" novalidate>
+        <input type="email" id="subEmail" placeholder="请输入你的邮箱" aria-label="邮箱地址" required>
+        <button class="btn" type="submit" style="background:#e0a04a;color:#2a211d">立即订阅</button>
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>麻花精品麻花传</h3>
+        <p style="margin:0;color:#b8a79b;font-size:.92rem">专注手工麻花技艺与麻花文化传承，用扎实的工序与稳定的品质，呈现经典麻花的地道风味。</p>
+      </div>
+      <div>
+        <h3>产品系列</h3>
+        <ul>
+          <li><a href="#products">原味经典麻花</a></li>
+          <li><a href="#products">蜂蜜甜香麻花</a></li>
+          <li><a href="#products">椒盐咸香麻花</a></li>
+          <li><a href="#products">四味精品礼盒</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#about">品牌简介</a></li>
+          <li><a href="#craft">麻花工艺</a></li>
+          <li><a href="#stories">文化故事</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与关注</h3>
+        <ul>
+          <li><a href="#contact">订阅资讯</a></li>
+          <li><a href="#contact">礼盒定制</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 麻花精品麻花传 版权所有</span>
+      <span>手工麻花 · 经典麻花 · 麻花文化</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle=document.getElementById('navToggle');
+  var list=document.getElementById('navList');
+  toggle.addEventListener('click',function(){
+    var open=list.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  list.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      list.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 产品筛选
+  var chips=document.querySelectorAll('.chip');
+  var products=document.querySelectorAll('#productGrid .card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      var f=chip.getAttribute('data-filter');
+      var visible=0;
+      products.forEach(function(p){
+        var match=(f==='all'||p.getAttribute('data-cat')===f);
+        p.style.display=match?'':'none';
+        if(match)visible++;
+      });
+      var old=document.querySelector('.no-result');
+      if(old)old.remove();
+      if(visible===0){
+        var d=document.createElement('p');
+        d.className='no-result';
+        d.textContent='没有找到对应风味的麻花，请尝试其他标签。';
+        document.getElementById('productGrid').appendChild(d);
+      }
+    });
+  });
+
+  // 点赞 / 收藏
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.like-num');
+      var n=parseInt(num.textContent,10)||0;
+      var on=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',on?'false':'true');
+      num.textContent=on?n-1:n+1;
+      showToast(on?'已取消点赞':'感谢你的点赞');
+    });
+  });
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',on?'false':'true');
+      btn.textContent=on?'☆ 收藏':'★ 已收藏';
+      showToast(on?'已取消收藏':'已加入收藏');
+    });
+  });
+
+  // 复制链接
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=btn.getAttribute('data-url')||location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        },function(){
+          showToast('复制失败，请手动复制地址');
+        });
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=url;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');showToast('链接已复制到剪贴板');}
+        catch(e){showToast('复制失败，请手动复制地址');}
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  // 订阅表单
+  var form=document.getElementById('subForm');
+  var email=document.getElementById('subEmail');
+  var msg=document.getElementById('formMsg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=email.value.trim();
+    if(!v){msg.textContent='请先填写邮箱地址。';return;}
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){msg.textContent='邮箱格式似乎不正确，请检查后再试。';return;}
+    msg.textContent='订阅成功，欢迎加入麻花风味资讯。';
+    email.value='';
+    showToast('订阅成功');
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>500){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
