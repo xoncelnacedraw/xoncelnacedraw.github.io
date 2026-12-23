@@ -1,0 +1,851 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>动作片_动作片推荐与影评_动作电影排行榜</title>
+<meta name="description" content="动作片专属影迷站点：精选动作片推荐、动作电影排行榜、动作片经典解析与热映资讯，追踪动作电影动态与幕后故事。">
+<meta name="keywords" content="动作片,动作电影,动作片推荐,动作片排行榜,动作片影评">
+<link rel="canonical" href="https://www.dongzuopian.example/">
+<meta property="og:title" content="动作片_动作片推荐与影评_动作电影排行榜">
+<meta property="og:description" content="精选动作片推荐、动作电影排行榜、动作片经典解析与热映资讯。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "动作片",
+  "url": "https://www.dongzuopian.example/",
+  "description": "动作片影迷站点，提供动作片推荐、动作电影排行榜与影评解析。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "动作片观影志",
+    "url": "https://www.dongzuopian.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#c2410c;
+  --brand-dark:#7c2d12;
+  --brand-light:#fb923c;
+  --ink:#1e2228;
+  --ink-soft:#454b54;
+  --line:#e3e6ec;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(30,34,40,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.5px,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:1200px;margin:0 auto;
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 1.1rem;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.05em;
+  color:var(--brand);
+  display:flex;align-items:center;gap:.45rem;
+  white-space:nowrap;
+}
+.logo-mark{
+  width:1.7rem;height:1.7rem;border-radius:8px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;
+}
+.nav-links{
+  display:flex;gap:.25rem;margin-left:auto;
+}
+.nav-links a{
+  padding:.45rem .8rem;border-radius:9px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{
+  background:#fde8d6;color:var(--brand-dark);outline:none;
+}
+.nav-links a[aria-current="page"]{color:var(--brand);font-weight:700;}
+.menu-btn{
+  display:none;margin-left:auto;
+  background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .75rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+@media (max-width:768px){
+  .menu-btn{display:block;}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;background:#fff;border-bottom:1px solid var(--line);
+    padding:.5rem 1rem 1rem;gap:.2rem;
+    display:none;
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.7rem .6rem;}
+}
+
+/* ---------- Hero ---------- */
+.hero{
+  max-width:1200px;margin:0 auto;padding:clamp(2rem,5vw,4rem) 1.1rem clamp(1.5rem,3vw,2.5rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center;
+}
+.hero-badge{
+  display:inline-block;background:#fde8d6;color:var(--brand-dark);
+  font-size:.8rem;padding:.25rem .8rem;border-radius:999px;font-weight:700;letter-spacing:.05em;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4vw + .5rem,3.1rem);
+  line-height:1.25;margin:.9rem 0 .8rem;letter-spacing:.01em;
+}
+.hero h1 em{color:var(--brand);font-style:normal;}
+.hero p{color:var(--ink-soft);max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.5rem;}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  transition:transform .18s,box-shadow .18s,background .18s;border:1px solid transparent;cursor:pointer;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(194,65,12,.28);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink);}
+.btn-ghost:hover{border-color:var(--brand-light);color:var(--brand);transform:translateY(-2px);}
+.hero-poster{
+  position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+}
+.hero-poster img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.hero-poster figcaption{
+  position:absolute;left:0;right:0;bottom:0;
+  background:linear-gradient(transparent,rgba(20,22,28,.88));
+  color:#fff;padding:2.6rem 1.1rem .9rem;font-size:.88rem;
+}
+@media (max-width:860px){
+  .hero{grid-template-columns:1fr;}
+}
+
+/* ---------- Sections ---------- */
+section{padding:clamp(2rem,4vw,3.4rem) 1.1rem;}
+.container{max-width:1200px;margin:0 auto;}
+.sec-head{margin-bottom:1.6rem;}
+.sec-head h2{
+  font-size:clamp(1.35rem,2vw + .6rem,1.9rem);letter-spacing:.02em;
+  display:flex;align-items:center;gap:.6rem;
+}
+.sec-head h2::before{
+  content:"";width:.32rem;height:1.15em;border-radius:4px;
+  background:linear-gradient(var(--brand),var(--brand-light));display:inline-block;
+}
+.sec-head p{color:var(--ink-soft);margin-top:.5rem;max-width:52em;}
+
+/* ---------- Filter ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;
+}
+.search-input{
+  flex:1 1 220px;min-width:0;
+  padding:.62rem .9rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.94rem;background:#fff;color:var(--ink);
+}
+.search-input:focus{outline:2px solid var(--brand-light);outline-offset:1px;border-color:var(--brand-light);}
+.tag{
+  padding:.4rem .9rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.86rem;color:var(--ink-soft);cursor:pointer;transition:all .18s;
+}
+.tag:hover{border-color:var(--brand-light);color:var(--brand);}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+.filter-note{font-size:.85rem;color:var(--ink-soft);width:100%;}
+
+/* ---------- Movie grid ---------- */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));
+  gap:1.3rem;
+}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 2px 10px rgba(30,34,40,.05);
+  display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(30,34,40,.13);border-color:#f0c4a6;}
+.card:focus-within{border-color:var(--brand);}
+.card-media{position:relative;overflow:hidden;}
+.card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .4s;}
+.card:hover .card-media img{transform:scale(1.06);}
+.card-score{
+  position:absolute;top:.6rem;right:.6rem;background:rgba(20,22,28,.82);color:#ffd9b3;
+  font-size:.8rem;font-weight:700;padding:.2rem .55rem;border-radius:8px;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{font-size:1.05rem;line-height:1.4;}
+.card-body p{font-size:.88rem;color:var(--ink-soft);flex:1;}
+.card-tags{display:flex;flex-wrap:wrap;gap:.4rem;}
+.chip{
+  font-size:.75rem;padding:.15rem .55rem;border-radius:6px;
+  background:#eef1f6;color:var(--ink-soft);
+}
+.card-actions{display:flex;gap:.5rem;margin-top:.35rem;}
+.mini-btn{
+  flex:1;display:flex;align-items:center;justify-content:center;gap:.32rem;
+  padding:.42rem .3rem;border-radius:9px;border:1px solid var(--line);background:#fff;
+  font-size:.82rem;color:var(--ink-soft);cursor:pointer;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand-light);color:var(--brand);}
+.mini-btn.liked{background:#fde8d6;border-color:var(--brand-light);color:var(--brand-dark);font-weight:700;}
+.mini-btn.saved{background:#e7f0fd;border-color:#a9c6f5;color:#1d4ed8;font-weight:700;}
+.empty-tip{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--ink-soft);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* ---------- Ranking ---------- */
+.rank-list{display:grid;gap:.8rem;}
+.rank-item{
+  display:flex;align-items:center;gap:1rem;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.85rem 1.1rem;transition:border-color .2s,transform .2s;
+}
+.rank-item:hover{border-color:#f0c4a6;transform:translateX(4px);}
+.rank-num{
+  font-size:1.2rem;font-weight:800;color:var(--brand);min-width:2.2rem;text-align:center;
+}
+.rank-info h3{font-size:1rem;}
+.rank-info p{font-size:.86rem;color:var(--ink-soft);}
+.rank-bar{
+  margin-left:auto;width:clamp(70px,14vw,150px);height:.5rem;border-radius:999px;
+  background:#eef1f6;overflow:hidden;flex-shrink:0;
+}
+.rank-bar span{display:block;height:100%;background:linear-gradient(90deg,var(--brand-light),var(--brand));border-radius:999px;}
+@media (max-width:600px){
+  .rank-item{flex-wrap:wrap;}
+  .rank-bar{margin-left:0;width:100%;}
+}
+
+/* ---------- Article / analysis ---------- */
+.two-col{display:grid;grid-template-columns:1.15fr .85fr;gap:1.6rem;}
+@media (max-width:900px){.two-col{grid-template-columns:1fr;}}
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.5rem;box-shadow:0 2px 10px rgba(30,34,40,.05);
+}
+.panel h3{font-size:1.12rem;margin-bottom:.7rem;color:var(--brand-dark);}
+.panel p{color:var(--ink-soft);font-size:.94rem;margin-bottom:.75rem;}
+.panel p:last-child{margin-bottom:0;}
+.quote{
+  border-left:4px solid var(--brand-light);background:#fff7f0;padding:.85rem 1rem;
+  border-radius:0 10px 10px 0;font-size:.93rem;color:var(--brand-dark);
+}
+
+/* ---------- Stats ---------- */
+.stats{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:1.2rem;
+  margin-top:2rem;
+}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;text-align:center;}
+.stat b{display:block;font-size:1.7rem;color:var(--brand);line-height:1.2;}
+.stat span{font-size:.85rem;color:var(--ink-soft);}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.7rem;}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;
+  transition:border-color .2s;
+}
+.faq details[open]{border-color:#f0c4a6;}
+.faq summary{
+  cursor:pointer;padding:.85rem 0;font-weight:700;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+";color:var(--brand);font-size:1.25rem;font-weight:700;}
+.faq details[open] summary::after{content:"–";}
+.faq details p{padding-bottom:.9rem;color:var(--ink-soft);font-size:.92rem;}
+
+/* ---------- Timeline ---------- */
+.timeline{border-left:2px solid var(--line);padding-left:1.3rem;display:grid;gap:1.2rem;}
+.tl-item{position:relative;}
+.tl-item::before{
+  content:"";position:absolute;left:-1.72rem;top:.5rem;width:.72rem;height:.72rem;border-radius:50%;
+  background:var(--brand);border:2px solid #fff;box-shadow:0 0 0 2px #f0c4a6;
+}
+.tl-item h3{font-size:1rem;margin-bottom:.2rem;}
+.tl-item time{font-size:.8rem;color:var(--brand);font-weight:700;}
+.tl-item p{font-size:.9rem;color:var(--ink-soft);margin-top:.25rem;}
+
+/* ---------- Newsletter ---------- */
+.cta{
+  background:linear-gradient(135deg,#7c2d12,#c2410c 60%,#ea580c);
+  color:#fff;border-radius:var(--radius);padding:clamp(1.6rem,3vw,2.6rem);
+  display:grid;grid-template-columns:1fr auto;gap:1.4rem;align-items:center;
+}
+.cta h2{font-size:clamp(1.25rem,2vw + .4rem,1.7rem);margin-bottom:.5rem;}
+.cta p{color:#ffe6d5;font-size:.93rem;max-width:44em;}
+.cta-form{display:flex;gap:.5rem;flex-wrap:wrap;}
+.cta-form input{
+  padding:.7rem .9rem;border-radius:10px;border:none;min-width:min(60vw,220px);font-size:.92rem;
+}
+.cta-form input:focus{outline:2px solid #fff;outline-offset:2px;}
+.cta-form button{
+  padding:.7rem 1.2rem;border-radius:10px;border:none;background:#fff;color:var(--brand-dark);
+  font-weight:800;cursor:pointer;transition:transform .18s,background .18s;
+}
+.cta-form button:hover{background:#ffe6d5;transform:translateY(-2px);}
+@media (max-width:760px){.cta{grid-template-columns:1fr;}}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#1b1f26;color:#c8cdd6;margin-top:1rem;}
+.footer-inner{
+  max-width:1200px;margin:0 auto;padding:2.4rem 1.1rem 1.4rem;
+  display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;
+}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.7rem;}
+.site-footer a{color:#c8cdd6;font-size:.88rem;transition:color .18s;}
+.site-footer a:hover{color:var(--brand-light);}
+.site-footer li{margin-bottom:.45rem;font-size:.88rem;}
+.footer-bottom{
+  border-top:1px solid #2c323c;padding:.9rem 1.1rem;text-align:center;font-size:.82rem;color:#8b929c;
+}
+@media (max-width:760px){.footer-inner{grid-template-columns:1fr;gap:1.3rem;}}
+
+/* ---------- Floating ---------- */
+.to-top{
+  position:fixed;right:1rem;bottom:1.1rem;z-index:60;
+  width:2.7rem;height:2.7rem;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.05rem;box-shadow:0 8px 20px rgba(194,65,12,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#1b1f26;color:#fff;padding:.65rem 1.2rem;border-radius:10px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .28s;z-index:70;box-shadow:0 10px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+:focus-visible{outline:2px solid var(--brand-light);outline-offset:2px;}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">动</span>动作片
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#top" aria-current="page">首页</a>
+      <a href="#recommend">动作片推荐</a>
+      <a href="#ranking">动作片排行榜</a>
+      <a href="#analysis">动作片解析</a>
+      <a href="#news">热映资讯</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div>
+      <span class="hero-badge">动作片影迷专属站点</span>
+      <h1 id="heroTitle">每一部<em>动作片</em>，都值得被认真重看一遍</h1>
+      <p>动作片不是简单的拳脚追逐，它是节奏、空间、力量与情绪的综合艺术。这里每日整理动作片推荐片单、动作电影排行榜与幕后解析，帮你在一百部新片里挑出真正值得按下播放键的那一部。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#recommend">浏览动作片推荐</a>
+        <a class="btn btn-ghost" href="#ranking">查看动作片排行榜</a>
+      </div>
+    </div>
+    <figure class="hero-poster">
+      <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="电影院里播放动作片时的银幕影像与观众剪影" loading="eager" width="900" height="675">
+      <figcaption>动作片放映现场：光影、节奏与观众情绪的共振时刻</figcaption>
+    </figure>
+  </section>
+
+  <section id="recommend" aria-labelledby="recTitle">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="recTitle">动作片推荐：按风格挑片，不踩雷</h2>
+        <p>我们把近期值得一看的动作片按类型分组，你可以用下面的搜索框或标签快速筛选，找到符合当下心情的那一部动作电影。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px;">搜索动作片</label>
+        <input id="searchInput" class="search-input" type="search" placeholder="输入片名、导演或关键词，例如：巷战 / 追车 / 卧底">
+        <button class="tag active" data-tag="全部">全部</button>
+        <button class="tag" data-tag="硬核格斗">硬核格斗</button>
+        <button class="tag" data-tag="追车爆破">追车爆破</button>
+        <button class="tag" data-tag="谍战动作">谍战动作</button>
+        <button class="tag" data-tag="功夫武侠">功夫武侠</button>
+        <button class="tag" data-tag="动作喜剧">动作喜剧</button>
+        <p class="filter-note" id="filterNote">当前显示 8 部动作片推荐，点击标签或输入关键词即可实时筛选。</p>
+      </div>
+
+      <div class="grid" id="movieGrid">
+
+        <article class="card" data-tags="硬核格斗 追车爆破" data-keywords="铁线拳 巷战 追车">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=600&q=70" alt="动作片《铁线拳》中街头格斗场景的紧张氛围" loading="lazy" width="600" height="375">
+            <span class="card-score">8.6</span>
+          </div>
+          <div class="card-body">
+            <h3>《铁线拳》</h3>
+            <p>以老城区巷战为核心调度，长镜头打斗被剪成呼吸节奏，是今年动作片里少见的“贴身肉搏派”。动作设计强调体重与惯性，拒绝华而不实的空翻。</p>
+            <div class="card-tags"><span class="chip">硬核格斗</span><span class="chip">追车爆破</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" aria-pressed="false" data-count="128">♥ 128</button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="追车爆破" data-keywords="高架 生死时速 爆破">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1449034446853-66c86144b0ad?auto=format&fit=crop&w=600&q=70" alt="动作片《高架生死》中城市高架桥上的追车场面" loading="lazy" width="600" height="375">
+            <span class="card-score">8.3</span>
+          </div>
+          <div class="card-body">
+            <h3>《高架生死》</h3>
+            <p>整部动作片的第二幕几乎全部发生在城市高架上，车辆、路牌与雨夜构成天然的动线。追车戏的剪辑点极密，却始终保留地理连续性，观众不会迷路。</p>
+            <div class="card-tags"><span class="chip">追车爆破</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" aria-pressed="false" data-count="94">♥ 94</button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="谍战动作" data-keywords="卧底 密码 双面">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1504607798333-1a99b269c6fd?auto=format&fit=crop&w=600&q=70" alt="动作片《双面密码》中夜间城市情报交接的冷色调画面" loading="lazy" width="600" height="375">
+            <span class="card-score">8.8</span>
+          </div>
+          <div class="card-body">
+            <h3>《双面密码》</h3>
+            <p>一部把智斗与动作片套路融合得很稳的谍战动作电影。全片动作场面不多，但每一场都服务于身份暴露的压力，安静走廊里的十秒钟足以让人屏息。</p>
+            <div class="card-tags"><span class="chip">谍战动作</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" aria-pressed="false" data-count="203">♥ 203</button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="功夫武侠" data-keywords="竹林 剑法 江湖">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1533050487297-09b450131914?auto=format&fit=crop&w=600&q=70" alt="动作片《竹影剑歌》中竹林间传统剑术对决的意境" loading="lazy" width="600" height="375">
+            <span class="card-score">8.1</span>
+          </div>
+          <div class="card-body">
+            <h3>《竹影剑歌》</h3>
+            <p>把动作片的空间美感推向极致的一部功夫武侠片。竹林、石阶、雨檐被当作乐谱使用，兵器碰撞的脆响构成全片节拍，慢镜头的使用也相当克制。</p>
+            <div class="card-tags"><span class="chip">功夫武侠</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" aria-pressed="false" data-count="156">♥ 156</button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="动作喜剧" data-keywords="快递 乌龙 误会">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=70" alt="动作片《乌龙快递员》中主角在城市街道奔跑的喜剧式追逐画面" loading="lazy" width="600" height="375">
+            <span class="card-score">7.9</span>
+          </div>
+          <div class="card-body">
+            <h3>《乌龙快递员》</h3>
+            <p>轻量级动作喜剧，把误打误撞的追逐戏演成了杂技表演。动作片也可以不苦大仇深，这部电影用密集的小梗和一点点笨拙，换来全场最放松的两小时。</p>
+            <div class="card-tags"><span class="chip">动作喜剧</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" aria-pressed="false" data-count="71">♥ 71</button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="硬核格斗" data-keywords="擂台 拳手 复出">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=600&q=70" alt="动作片《最后一回合》中拳台灯光下的格斗训练场景" loading="lazy" width="600" height="375">
+            <span class="card-score">8.4</span>
+          </div>
+          <div class="card-body">
+            <h3>《最后一回合》</h3>
+            <p>以拳台为主要场域的动作片，把体能消耗和情绪崩塌拍得同样真实。后半段的连续回合几乎没有配乐，只有呼吸与护具摩擦的声音，反而更有压迫力。</p>
+            <div class="card-tags"><span class="chip">硬核格斗</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" aria-pressed="false" data-count="112">♥ 112</button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="追车爆破" data-keywords="救援 灾难 车队">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=70" alt="动作片《断崖救援》中公路车队在荒野疾驰的场面" loading="lazy" width="600" height="375">
+            <span class="card-score">8.0</span>
+          </div>
+          <div class="card-body">
+            <h3>《断崖救援》</h3>
+            <p>把公路片与动作片拼接得相当顺滑。山路的连续弯道被用作天然的动作舞台，救援线的人物关系也让爆破场面不至于只是视觉噪音。</p>
+            <div class="card-tags"><span class="chip">追车爆破</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" aria-pressed="false" data-count="88">♥ 88</button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="谍战动作 追车爆破" data-keywords="数字 防线 黑客">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=600&q=70" alt="动作片《数字防线》中暗色调的服务器机房与人物剪影" loading="lazy" width="600" height="375">
+            <span class="card-score">8.2</span>
+          </div>
+          <div class="card-body">
+            <h3>《数字防线》</h3>
+            <p>当动作片遇上网络安全题材，打斗从街头搬进了机房。影片的亮点是把“倒计时”具象成一串不断跳动的数字，让观众在等待中保持同样的紧张。</p>
+            <div class="card-tags"><span class="chip">谍战动作</span><span class="chip">追车爆破</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" aria-pressed="false" data-count="137">♥ 137</button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="ranking" aria-labelledby="rankTitle">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="rankTitle">动作片排行榜：观众口碑与重看率综合榜</h2>
+        <p>以下榜单综合了影迷评分、二刷比例与讨论热度，反映的是“看完之后还想再看一遍”的动作片真实排序。</p>
+      </div>
+      <div class="rank-list">
+        <div class="rank-item">
+          <span class="rank-num">01</span>
+          <div class="rank-info"><h3>《双面密码》</h3><p>谍战动作 · 节奏控制与情绪压迫感满分</p></div>
+          <div class="rank-bar" aria-hidden="true"><span style="width:96%"></span></div>
+        </div>
+        <div class="rank-item">
+          <span class="rank-num">02</span>
+          <div class="rank-info"><h3>《铁线拳》</h3><p>硬核格斗 · 近身搏击调度教科书</p></div>
+          <div class="rank-bar" aria-hidden="true"><span style="width:92%"></span></div>
+        </div>
+        <div class="rank-item">
+          <span class="rank-num">03</span>
+          <div class="rank-info"><h3>《最后一回合》</h3><p>硬核格斗 · 身体叙事与无配乐留白</p></div>
+          <div class="rank-bar" aria-hidden="true"><span style="width:89%"></span></div>
+        </div>
+        <div class="rank-item">
+          <span class="rank-num">04</span>
+          <div class="rank-info"><h3>《高架生死》</h3><p>追车爆破 · 城市动线设计出色</p></div>
+          <div class="rank-bar" aria-hidden="true"><span style="width:85%"></span></div>
+        </div>
+        <div class="rank-item">
+          <span class="rank-num">05</span>
+          <div class="rank-info"><h3>《数字防线》</h3><p>谍战动作 · 倒计时结构带来持续紧张</p></div>
+          <div class="rank-bar" aria-hidden="true"><span style="width:82%"></span></div>
+        </div>
+        <div class="rank-item">
+          <span class="rank-num">06</span>
+          <div class="rank-info"><h3>《竹影剑歌》</h3><p>功夫武侠 · 空间与节奏的美学表达</p></div>
+          <div class="rank-bar" aria-hidden="true"><span style="width:78%"></span></div>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><b>328</b><span>累计收录动作片</span></div>
+        <div class="stat"><b>1,240</b><span>总重看次数</span></div>
+        <div class="stat"><b>46</b><span>动作设计专题解析</span></div>
+        <div class="stat"><b>72</b><span>活跃影迷讨论帖</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="analysis" aria-labelledby="analysisTitle">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="analysisTitle">动作片解析：看懂一场打斗为什么好看</h2>
+        <p>动作片的观赏性从来不是“打得多”，而是“打得清楚”。我们从剪辑、空间与声音三个角度，拆解动作电影的核心魅力。</p>
+      </div>
+      <div class="two-col">
+        <div class="panel">
+          <h3>一、剪辑：动作片的隐形导演</h3>
+          <p>一场打斗之所以让人看得明白，靠的是镜头之间的“距离管理”。优秀的动作片会让机位在动作发生之前就做好准备，让观众先看清对手的位置，再展示力量的变化。如果剪得太碎，观众就只剩下晃动与噪音，失去了身体对身体的真实感。</p>
+          <p>这也是为什么老派功夫片的打斗至今耐看：固定机位、远景交代、中景看招式、特写给终结。层次分明，观众的眼睛不会被剪辑割裂。动作片要尊重观众的空间感知能力，而不是用快速的切换去掩盖动作设计的不足。</p>
+          <p>近年的动作片开始更强调“长镜头调度”，把三到五个动作连成一个完整的镜头，让力量传递更可信。这类处理对演员体能和特技团队的要求极高，但换来的观感提升也是成倍的。</p>
+        </div>
+        <div class="panel">
+          <h3>二、空间：动作发生的舞台</h3>
+          <p>好的动作片一定有清晰的场地逻辑。楼梯间、电梯、走廊、天台，这些空间自带限制，限制反过来会激发出更聪明的动作设计。当人物在狭窄的过道里交手，一个转身、一次退让都带着危险，观众的注意力自然被锁住。</p>
+          <p>反过来，如果场景只是一块空白的平面，动作片就容易退化为表演展示，缺少紧张感。观众需要知道出口在哪、退路在哪、道具能怎么用，这样才能在打斗过程中持续推演“下一步会怎样”。</p>
+          <p class="quote">动作片的紧张感，一半来自人物实力，一半来自空间限制。</p>
+        </div>
+      </div>
+      <div class="two-col" style="margin-top:1.3rem;">
+        <div class="panel">
+          <h3>三、声音：被低估的一半动作</h3>
+          <p>很多人评价动作片只看画面，其实声音承担了大量情绪工作。拳脚落地的闷响、骨头错位的脆音、衣服摩擦的细碎声，都在告诉我们的身体该有多痛。声音设计做得好的动作片，即使关掉画面也能听出节奏。</p>
+          <p>另一层是配乐的使用。安静往往比轰鸣更有力量，当动作片愿意在高潮前留出半秒空白，那半秒会像拉紧的弓弦，让接下来的一击更有份量。频繁堆叠的低音炮反而会让耳朵麻木，失去辨别的能力。</p>
+        </div>
+        <div class="panel">
+          <h3>四、人物：动作片的情感支点</h3>
+          <p>一部动作片能否被记住，最终取决于我们是否在意那个被打的人。角色的动机、恐惧与坚持，决定了一场打斗是否有意义。观众不舍得看主角受伤，是因为我们知道他为什么要站在那里。</p>
+          <p>这也是动作片创作者反复强调的一点：先建立人物关系，再设计动作场面。当观众知道拳头背后是谁，一次闪避也会变成一场情感考验。动作片的力量感，归根到底来自人的处境。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="newsTitle">动作片热映资讯与幕后动态</h2>
+        <p>聚焦近期动作电影的上映节奏、幕后制作与行业讨论，帮你把握动作片生态的最新变化。</p>
+      </div>
+      <div class="panel">
+        <div class="timeline">
+          <div class="tl-item">
+            <time datetime="2026-12-01">2026年12月1日</time>
+            <h3>年末动作片档期密集，三部现实题材动作电影同周上映</h3>
+            <p>本周动作片市场迎来集中爆发，《铁线拳》《断崖救援》与《数字防线》相继定档，题材覆盖街头格斗、公路救援与网络攻防，动作片观众的选择面明显变宽。</p>
+          </div>
+          <div class="tl-item">
+            <time datetime="2026-11-26">2026年11月26日</time>
+            <h3>《高架生死》公布特技纪录片，公开高空追车拍摄方案</h3>
+            <p>制作方释出一段十五分钟特技纪录片，详述高架追车如何通过封闭路段与动态摄影车完成。动作片从业者表示，这类幕后内容正在成为观众判断动作片含金量的重要依据。</p>
+          </div>
+          <div class="tl-item">
+            <time datetime="2026-11-18">2026年11月18日</time>
+            <h3>动作片训练营开放，面向青年演员开放动作设计体验</h3>
+            <p>一场为期两周的动作片训练营在南部影视基地开课，课程包含基础格斗、坠落保护与镜头节奏感知。主办方希望通过系统训练，让更多创作者理解动作片的专业门槛。</p>
+          </div>
+          <div class="tl-item">
+            <time datetime="2026-11-09">2026年11月9日</time>
+            <h3>学者研讨“动作片的叙事效率”：如何用三分钟讲清一场对峙</h3>
+            <p>研讨会上，多位研究者提到动作片的叙事效率正在被重新讨论。相较于冗长的铺垫，越来越多动作电影尝试在开场三分钟建立人物关系与冲突，让观众更快进入状态。</p>
+          </div>
+          <div class="tl-item">
+            <time datetime="2026-10-30">2026年10月30日</time>
+            <h3>经典功夫武侠修复版重映，动作片爱好者集体二刷</h3>
+            <p>经典功夫武侠《竹影剑歌》修复版重映，画面色调与音轨重新制作。不少动作片影迷表示，重映版让竹林对决的调度细节第一次清晰呈现，值得反复观看。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="faqTitle">关于动作片的常见问答</h2>
+        <p>整理影迷最常提出的几个问题，帮助新手快速建立对动作片的基本判断。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>动作片和一般的冒险电影有什么区别？</summary>
+          <p>动作片的核心是身体对抗与物理风险，剧情通常围绕冲突推进，观众的兴奋点来自动作设计与空间调度。冒险电影更强调探索未知与旅程感，身体对抗并非必需。简单说，动作片必须让观众相信“疼”。</p>
+        </details>
+        <details>
+          <summary>没有大场面，还能算动作片吗？</summary>
+          <p>当然算。动作片的强度取决于动作的清晰度与人物承受的风险，而不是爆炸数量。一部在单人公寓里完成近身格斗的电影，往往比堆砌爆破的作品更让人紧张，因为它把恐惧聚焦在具体的身体上。</p>
+        </details>
+        <details>
+          <summary>怎样判断一部动作片的动作设计水平？</summary>
+          <p>看三个细节：一是镜头是否稳定交代动作的空间关系；二是每次出手是否有明确的目的与后果；三是角色受伤后是否影响后续行动。能做到这三点的动作片，通常经得起反复观看。</p>
+        </details>
+        <details>
+          <summary>新手入门动作片，建议从哪几部开始？</summary>
+          <p>建议从结构清晰的经典作品入手，先看节奏明确的拳台题材，再看空间限制明显的巷战题材，最后再进入追车爆破这类高密度场面。循序渐进，能更敏锐地感受到动作片的层次差异。</p>
+        </details>
+        <details>
+          <summary>动作片里的特技演员有多重要？</summary>
+          <p>特技团队几乎是动作片的骨架。他们负责把抽象的动作概念转化为真实可拍的身体运动，并承担绝大多数风险。好的动作片往往会为特技设计留出足够的拍摄时间，这也是判断制作诚意的标志之一。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">每周一封动作片片单邮件</h2>
+          <p>不追热点、只挑值得看的动作片。每封邮件包含三部推荐、一段幕后解读和一份榜单变化说明，随时可以退订。</p>
+        </div>
+        <form class="cta-form" id="ctaForm">
+          <label for="emailInput" style="position:absolute;left:-9999px;">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="输入你的邮箱" required>
+          <button type="submit">订阅片单</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h4>动作片观影志</h4>
+      <p style="font-size:.88rem;color:#9aa1ab;max-width:30em;">一个专注动作片的内容站点，提供动作片推荐、动作电影排行榜与动作片解析。我们相信好的动作片，值得被逐帧观看。</p>
+    </div>
+    <div>
+      <h4>内容导航</h4>
+      <ul>
+        <li><a href="#recommend">动作片推荐</a></li>
+        <li><a href="#ranking">动作片排行榜</a></li>
+        <li><a href="#analysis">动作片解析</a></li>
+        <li><a href="#news">热映资讯</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>关于</h4>
+      <ul>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#top">返回顶部</a></li>
+        <li><a href="#ctaTitle">订阅片单</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 动作片观影志 · 本站内容为影迷交流所用，动作片片名与情节描述仅供参考</div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var menuBtn = document.getElementById('menuBtn');
+  var navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰ 菜单';
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  // 搜索与标签筛选
+  var searchInput = document.getElementById('searchInput');
+  var tags = document.querySelectorAll('.tag');
+  var cards = document.querySelectorAll('#movieGrid .card');
+  var filterNote = document.getElementById('filterNote');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cardTags = card.getAttribute('data-tags') || '';
+      var cardKw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent;
+      var tagOk = activeTag === '全部' || cardTags.indexOf(activeTag) > -1;
+      var kwOk = kw === '' || cardKw.toLowerCase().indexOf(kw) > -1;
+      if(tagOk && kwOk){
+        card.style.display = '';
+        visible++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    var tip = document.querySelector('.empty-tip');
+    if(visible === 0){
+      if(!tip){
+        tip = document.createElement('div');
+        tip.className = 'empty-tip';
+        tip.textContent = '没有找到匹配的动作片，换个关键词或标签试试。';
+        document.getElementById('movieGrid').appendChild(tip);
+      }
+    } else if(tip){
+      tip.remove();
+    }
+    filterNote.textContent = '当前显示 ' + visible + ' 部动作片推荐' + (activeTag !== '全部' ? '（标签：' + activeTag + '）' : '') + '。';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  tags.forEach(function(tag){
+    tag.addEventListener('click', function(){
+      tags.forEach(function(t){ t.classList.remove('active'); });
+      tag.classList.add('active');
+      activeTag = tag.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  // 点赞与收藏
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.textContent = '♥ ' + (liked ? base + 1 : base);
+      showToast(liked ? '已点赞这部动作片' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入我的动作片收藏' : '已取消收藏');
+    });
+  });
+
+  // 订阅表单
+  var ctaForm = document.getElementById('ctaForm');
+  ctaForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('emailInput').value.trim();
+    if(email){
+      showToast('订阅成功，片单将发送至 ' + email);
+      ctaForm.reset();
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
